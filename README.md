@@ -65,5 +65,7 @@ aws cloudformation create-stack --stack-name rds-stack --template-body file://cl
 GitHub Repo Link: https://github.com/Dhyey1811/IAC-Final-Project
 Author
 Name: Dhyey
+
 Course: PROG 8870 - Final Project
-Instructor: [Add Instructor Name]
+
+Instructor: Vikas Vattikonda
